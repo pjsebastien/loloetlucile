@@ -1,0 +1,10 @@
+# Reste sur l'ordinateur, n'est pas envoyé sur GitHub
+*.zip
+photos-originales/
+photos-libres/
+shorts/
+node_modules/
+.vercel/
+.env*
+Thumbs.db
+desktop.ini
