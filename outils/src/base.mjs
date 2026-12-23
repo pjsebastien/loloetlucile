@@ -28,7 +28,7 @@ export function page({t,url,title,desc,corps,alternes,ld=[],type='website',img='
 <meta name="description" content="${esc(desc)}">${noindex?'\n<meta name="robots" content="noindex,follow">':`\n<link rel="canonical" href="${SITE}${canon||url}">`}
 ${alt?LANGUES.filter(c=>alt[c]).map(c=>`<link rel="alternate" hreflang="${c}" href="${SITE}${alt[c]}">`).join('')+`<link rel="alternate" hreflang="x-default" href="${SITE}${alt.en||alt.fr}">\n`:''}<meta property="og:type" content="${type}"><meta property="og:site_name" content="Chez Lolo &amp; Lucile"><meta property="og:locale" content="${t.locale.replace('-','_')}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${url}"><meta property="og:image" content="${SITE}${img}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#ffffff">${url==='/'?'\n<meta name="google-site-verification" content="yGsjdnyw0sK7dWN4SnbohrK3_aIIDKoqVHPgUpFidBA">':''}
 <link rel="icon" href="/assets/img/logo-96.png"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>${preload}
 <link rel="stylesheet" href="/assets/css/style.css">
