@@ -13,8 +13,8 @@ Le site est sur GitHub : https://github.com/pjsebastien/loloetlucile. Vercel le 
 
 1. Sur vercel.com, connecte-toi avec ton compte GitHub.
 2. Clique sur « Add New », puis « Project », et importe `loloetlucile`.
-3. **Root Directory** : clique sur « Edit » et choisis le dossier `site`. C'est le réglage le plus important.
-4. Framework Preset : « Other ». Laisse les commandes de construction vides.
+3. Ne change aucun réglage : le fichier `vercel.json` indique déjà à Vercel le dossier `site`.
+4. Vérifie seulement que « Framework Preset » est sur « Other ».
 5. Clique sur « Deploy ». Vercel te donne une adresse de test en `.vercel.app`. Vérifie-la avant de toucher au domaine.
 6. Sauvegarde l'ancien WordPress depuis le cPanel d'o2switch.
 7. Dans Vercel, ouvre « Settings », puis « Domains ». Ajoute `www.chambre-hote-antananarivo.com` et `chambre-hote-antananarivo.com`. Choisis la version avec `www` comme adresse principale.

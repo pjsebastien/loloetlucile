@@ -1,0 +1,332 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/madagascar-janvier-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#janvier",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-janvier-activites",
+   "destination": "/partir-madagascar-climat-conseils/#janvier",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-fevrier-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#fevrier",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-fevrier-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#fevrier",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-mars-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#mars",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-mars-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#mars",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-avril-conseils/",
+   "destination": "/partir-madagascar-climat-conseils/#avril",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-avril-conseils",
+   "destination": "/partir-madagascar-climat-conseils/#avril",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-mai-conseils/",
+   "destination": "/partir-madagascar-climat-conseils/#mai",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-mai-conseils",
+   "destination": "/partir-madagascar-climat-conseils/#mai",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-juin-meteo-conseils/",
+   "destination": "/partir-madagascar-climat-conseils/#juin",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-juin-meteo-conseils",
+   "destination": "/partir-madagascar-climat-conseils/#juin",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-juillet-conseils/",
+   "destination": "/partir-madagascar-climat-conseils/#juillet",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-juillet-conseils",
+   "destination": "/partir-madagascar-climat-conseils/#juillet",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-aout-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#aout",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-aout-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#aout",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-septembre-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#septembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-septembre-activites",
+   "destination": "/partir-madagascar-climat-conseils/#septembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-octobre-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#octobre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-octobre-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#octobre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-novembre-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#novembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-novembre-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#novembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-decembre-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#decembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-decembre-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#decembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-d%C3%A9cembre-meteo-activites/",
+   "destination": "/partir-madagascar-climat-conseils/#decembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/madagascar-d%C3%A9cembre-meteo-activites",
+   "destination": "/partir-madagascar-climat-conseils/#decembre",
+   "statusCode": 301
+  },
+  {
+   "source": "/meteo-madagascar-climat-periodes/",
+   "destination": "/partir-madagascar-climat-conseils/",
+   "statusCode": 301
+  },
+  {
+   "source": "/meteo-madagascar-climat-periodes",
+   "destination": "/partir-madagascar-climat-conseils/",
+   "statusCode": 301
+  },
+  {
+   "source": "/cyclones-madagascar-preparation/",
+   "destination": "/partir-madagascar-climat-conseils/#cyclones",
+   "statusCode": 301
+  },
+  {
+   "source": "/cyclones-madagascar-preparation",
+   "destination": "/partir-madagascar-climat-conseils/#cyclones",
+   "statusCode": 301
+  },
+  {
+   "source": "/capitale-madagascar-histoire-culture/",
+   "destination": "/faire-antananarivo-visites-activites/",
+   "statusCode": 301
+  },
+  {
+   "source": "/capitale-madagascar-histoire-culture",
+   "destination": "/faire-antananarivo-visites-activites/",
+   "statusCode": 301
+  },
+  {
+   "source": "/que-faire-salary-lagons/",
+   "destination": "/ifaty-mangily-plages-plongee/#salary",
+   "statusCode": 301
+  },
+  {
+   "source": "/que-faire-salary-lagons",
+   "destination": "/ifaty-mangily-plages-plongee/#salary",
+   "statusCode": 301
+  },
+  {
+   "source": "/drapeau-madagascar-signification/",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/drapeau-madagascar-signification",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/potagers-malgaches-traditions/",
+   "destination": "/cuisine-malgache-plats/",
+   "statusCode": 301
+  },
+  {
+   "source": "/potagers-malgaches-traditions",
+   "destination": "/cuisine-malgache-plats/",
+   "statusCode": 301
+  },
+  {
+   "source": "/assurance-voyage-mada/",
+   "destination": "/dangers-madagascar-voyage/",
+   "statusCode": 301
+  },
+  {
+   "source": "/assurance-voyage-mada",
+   "destination": "/dangers-madagascar-voyage/",
+   "statusCode": 301
+  },
+  {
+   "source": "/sejour-authentique-pres-de-laeroport-ivato/",
+   "destination": "/hotels-aeroport-ivato/",
+   "statusCode": 301
+  },
+  {
+   "source": "/sejour-authentique-pres-de-laeroport-ivato",
+   "destination": "/hotels-aeroport-ivato/",
+   "statusCode": 301
+  },
+  {
+   "source": "/maison-hote-familiale-antananarivo/",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/maison-hote-familiale-antananarivo",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/category/(.*)",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/author/(.*)",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/page/(.*)",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/feed/",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/feed",
+   "destination": "/blog/",
+   "statusCode": 301
+  },
+  {
+   "source": "/elementor-hf/(.*)",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/sitemap_index.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/post-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  },
+  {
+   "source": "/page-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "statusCode": 301
+  }
+ ],
+ "headers": [
+  {
+   "source": "/assets/fonts/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/assets/css/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/assets/js/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/assets/img/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "SAMEORIGIN"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(), microphone=(), geolocation=()"
+    }
+   ]
+  }
+ ],
+ "framework": null,
+ "outputDirectory": "site"
+}
